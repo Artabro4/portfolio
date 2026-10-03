@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <rect width="1200" height="900" fill="#0a0a0a"/>
+  <text x="72" y="104" fill="#ffffff" fill-opacity="0.55" font-family="ui-monospace, Menlo, monospace" font-size="30" letter-spacing="2">PLACEHOLDER — 2026</text>
+  <text fill="#ffffff" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="88" letter-spacing="-3"><tspan x="72" y="724">NASA Space Apps</tspan><tspan x="72" y="810">Challenge</tspan></text>
+</svg>
