@@ -31,7 +31,7 @@ export type Project = {
   draft?: boolean;
 };
 
-export const projects: Project[] = [
+const allProjects: Project[] = [
   {
     slug: 'rag-study-assistant',
     name: 'RAG Study Assistant',
@@ -203,3 +203,6 @@ export const projects: Project[] = [
     links: []
   }
 ];
+
+/** Solo se muestran en la web los proyectos reales (sin `draft: true`). */
+export const projects: Project[] = allProjects.filter(p => !p.draft);
